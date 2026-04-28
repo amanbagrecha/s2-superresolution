@@ -1,0 +1,16 @@
+[project]
+name = "s2-superresolution"
+version = "0.1.0"
+description = "Helper scripts and benchmark notes for a Sentinel-2 super-resolution comparison workflow."
+requires-python = ">=3.12"
+dependencies = [
+    "av>=17.0.0",
+    "imageio[ffmpeg]>=2.37.3",
+    "matplotlib>=3.10.8",
+    "moviepy>=1.0.3",
+    "numpy>=2.4.4",
+    "odfpy>=1.4.1",
+    "pillow>=12.2.0",
+    "python-pptx>=1.0.2",
+    "rasterio>=1.5.0",
+]

@@ -1,0 +1,31 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info/
+
+# Virtual environments
+.venv/
+
+# Large data and generated artifacts
+*.tif
+*.tiff
+*.zip
+*.mp4
+*.gif
+*.pdf
+*.pptx
+*.odp
+*.docx
+*.html
+
+# Quarto / exported assets
+slides/
+export-experiments/
+*_files/
+images/
+
+# Local tooling
+.claude/
